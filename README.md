@@ -1,7 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.png"
-       width="100%"
-       alt="Sadik Ture Developer Banner">
+  <img src="./assets/profile-banner.png.jpg" width="100%" />
 </p>
 
 # Hey, I'm Sadik Ture 👋
