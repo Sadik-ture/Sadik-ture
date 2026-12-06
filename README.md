@@ -1,104 +1,132 @@
-<p align="center">
-  <img src="./assets/profile-banner.png.jpg" width="100%" />
-</p>
+# 👋 Hello, I'm Sadik Ture
 
-# Hey, I'm Sadik Ture 👋
+<table border="0">
+<tr>
+<td width="35%" align="center" valign="middle">
+<img src="./assets/sadik-profile.webp" width="220" alt="Sadik Ture" />
+</td>
+<td width="65%" valign="middle">
+
+# SADIK TURE
 
 ### Software Engineer | Full-Stack Developer | AI Enthusiast
 
-\<p align="center">   Building meaningful digital solutions through code, creativity, and intelligent technology. \</p>
+Building meaningful digital solutions through code, creativity, and intelligent technology.
 
-\<p align="center">   📍 Jimma, Ethiopia \&nbsp; • \&nbsp; 💻 Software Engineering \&nbsp; • \&nbsp; 🚀 Full-Stack Development \</p>
+📍 Jimma, Ethiopia
 
-\<p align="center">   \<a href="[https://github.com/Sadik-ture](https://github.com/Sadik-ture)">     \<img src="[https://img.shields.io/badge/GitHub-Sadik--ture-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Sadik--ture-181717?style=for-the-badge\&logo=github)" />   \</a>   \<img src="[https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI-7C3AED?style=for-the-badge](https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI-7C3AED?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-Building%20%26%20Learning-2563EB?style=for-the-badge](https://img.shields.io/badge/Status-Building%20%26%20Learning-2563EB?style=for-the-badge)" /> \</p>
+🌐 Full-Stack Development
+
+🤖 Artificial Intelligence & Machine Learning
+
+🚀 Software Engineering & Innovation
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineering student passionate about building practical, scalable, and impactful technology solutions.
+I'm a Software Engineering student at Jimma University, passionate about developing practical software solutions and exploring emerging technologies.
 
-I enjoy turning ideas into functional applications, exploring modern development technologies, and solving real-world problems through software.
+I enjoy transforming ideas into functional applications, solving real-world problems, and continuously improving my engineering skills.
 
-- 🎓 Studying Software Engineering at Jimma University.
-- 🌐 Interested in full-stack web application development.
+- 🎓 Software Engineering student.
+- 💻 Interested in modern full-stack development.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🧠 Interested in software architecture and problem-solving.
-- 🌍 Passionate about technology that creates meaningful impact.
-- 🤝 Open to collaboration, innovation, and open-source learning.
+- 🏗️ Building web applications and scalable software systems.
+- 🌍 Interested in technology that creates meaningful impact.
+- 🤝 Open to collaboration and learning opportunities.
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Technology Stack
 
-### Languages
+**Programming Languages**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=php,js,python,html,css,mysql](https://skillicons.dev/icons?i=php,js,python,html,css,mysql)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=php,js,python,html,css" />
+</p>
 
-### Frontend Development
+**Frontend Development**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,tailwind,vite](https://skillicons.dev/icons?i=react,tailwind,vite)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite" />
+</p>
 
-### Backend Development
+**Backend Development**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=laravel,nodejs,express](https://skillicons.dev/icons?i=laravel,nodejs,express)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=laravel,nodejs,express" />
+</p>
 
-### Databases & Development Tools
+**Databases & Tools**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,vscode,postman](https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,vscode,postman)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,vscode,postman" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. BookEasy ET
+### 🟣 BookEasy ET
+An Ethiopian service marketplace connecting customers with local service providers.
 
-A service marketplace concept designed to connect customers with local service providers in Ethiopia.
+**Highlights:** Service discovery, appointments, restaurant ordering, and digital payments.
 
-**Focus:** Service discovery, booking management, restaurant ordering, and digital payments.
-
-### 02. Daandii
-
+### 🔵 Daandii
 A web-based indoor campus navigation system designed to help students and visitors navigate university buildings.
 
-**Focus:** QR positioning, interactive maps, route planning, and augmented reality.
+**Highlights:** QR positioning, interactive maps, route planning, and augmented reality.
 
-### 03. JU Event Management System
+### 🟢 JU Event Management System
+A university event management platform designed to simplify event organization and participation.
 
-A university event management platform designed to simplify event organization, user management, and participation.
+**Highlights:** Laravel, role-based access control, dashboards, and event management.
 
-**Focus:** Laravel, role-based access control, dashboards, and event management.
+### 🟡 Gebeya Book
+A digital bookkeeping concept designed to support Ethiopian small businesses.
 
-### 04. Gebeya Book
-
-An AI-oriented bookkeeping concept designed to support Ethiopian small businesses with financial record management.
-
-**Focus:** Digital bookkeeping, credit tracking, and intelligent business support.
+**Highlights:** Financial record management, credit tracking, and intelligent business support.
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Sadik-ture&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB](https://github-readme-stats.vercel.app/api?username=Sadik-ture\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=8B5CF6\&text_color=E5E7EB)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sadik-ture&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB](https://github-readme-stats.vercel.app/api/top-langs/?username=Sadik-ture\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&text_color=E5E7EB)" /> \</p>
+<p align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sadik-ture&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sadik-ture&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" />
+</p>
 
-\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=Sadik-ture&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA](https://streak-stats.demolab.com?user=Sadik-ture\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=A78BFA\&fire=8B5CF6\&currStreakLabel=A78BFA)" /> \</p>
+<p align="center">
+<img width="70%" src="https://streak-stats.demolab.com?user=Sadik-ture&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" />
+</p>
 
 ---
 
-## 🎯 Current Focus
+## 🎯 Currently Working On
 
 - Building modern full-stack applications.
-- Improving backend architecture and API development.
-- Exploring AI-powered software solutions.
-- Strengthening problem-solving and software engineering skills.
-- Creating technology solutions for real-world challenges.
+- Improving backend development and API architecture.
+- Exploring AI-powered applications.
+- Strengthening software engineering and problem-solving skills.
+- Creating useful technology solutions.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in connecting with developers, innovators, and people who enjoy building meaningful technology.
+I'm always interested in connecting with developers, exchanging ideas, and collaborating on meaningful projects.
 
-\<p align="center">   \<a href="[https://github.com/Sadik-ture](https://github.com/Sadik-ture)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+<a href="https://github.com/Sadik-ture">
+<img src="https://img.shields.io/badge/GitHub-Sadik--ture-181717?style=for-the-badge&logo=github" />
+</a>
+</p>
 
-\<p align="center">   \<b>Think. Build. Innovate. Repeat. 🚀\</b> \</p>
+<p align="center">
+<b>Think. Build. Innovate. Repeat. 🚀</b>
+</p>
