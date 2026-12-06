@@ -1,238 +1,323 @@
 
-<!-- ================ ANIMATED HEADER ================ -->
+<!-- =====================================================
+     SADIK TURE | PREMIUM GITHUB DEVELOPER PORTFOLIO
+     Theme: Midnight Navy + Purple
+====================================================== -->
 
+<!-- HERO -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:312E81,100:7C3AED&height=220&section=header&text=SADIK%20TURE&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descAlignY=60&descSize=14" alt="Sadik Ture profile header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,45:211B4B,100:7C3AED&height=240&section=header&text=SADIK%20TURE&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descSize=14&descAlignY=60&descColor=D8CCFF" alt="Sadik Ture" />
 </p>
 
-<!-- ================ TYPING ANIMATION ================ -->
-
+<!-- TYPING EFFECT -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&height=55&lines=Building+Digital+Solutions+with+Code;Full-Stack+Web+Developer;Exploring+Artificial+Intelligence;Turning+Ideas+into+Real+Applications;Always+Learning.+Always+Building." alt="Animated typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=850&height=55&lines=Engineering+Ideas+Into+Reality.;Building+Modern+Full-Stack+Applications.;Exploring+Artificial+Intelligence.;Solving+Problems+Through+Technology.;Learning.+Building.+Innovating." alt="Typing animation" />
 </p>
-
-<!-- ================ PROFILE INTRODUCTION ================ -->
-
-<table>
-  <tr>
-    <td width="35%" align="center" valign="middle">
-      <img src="./assets/sadik-profile.webp" width="220" alt="Sadik Ture" />
-    </td>
-    <td width="65%" valign="middle">
-
-# Hello, I'm Sadik 👋
-
-### Software Engineering Student | Full-Stack Developer
-
-I'm passionate about engineering meaningful digital products, building modern web applications, and exploring intelligent technologies.
-
-📍 Jimma, Ethiopia
-
-🎓 Jimma University
-
-💻 Full-Stack Development
-
-🤖 Artificial Intelligence & Machine Learning
-
-🌍 Technology for real-world impact
-
-    </td>
-  </tr>
-</table>
 
 <p align="center">
   <a href="https://github.com/Sadik-ture">
-    <img src="https://img.shields.io/badge/GitHub-Sadik--ture-181717?style=for-the-badge&logo=github" alt="GitHub" />
+    <img src="https://img.shields.io/badge/PROFILE-SADIK--TURE-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
   </a>
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%2B%20AI-7C3AED?style=for-the-badge" alt="Full Stack and AI" />
-  <img src="https://img.shields.io/badge/Location-Ethiopia-312E81?style=for-the-badge" alt="Ethiopia" />
+  <img src="https://img.shields.io/badge/FOCUS-FULL--STACK%20%2B%20AI-312E81?style=for-the-badge" alt="Focus"/>
+  <img src="https://img.shields.io/badge/BASED%20IN-ETHIOPIA-0B1020?style=for-the-badge" alt="Location"/>
 </p>
 
 ---
 
-## 👨‍💻 ABOUT ME
-
-I'm a Software Engineering student who enjoys transforming ideas into useful software solutions.
-
-My interests include:
-
-- Developing modern, responsive web applications.
-- Designing backend systems and RESTful APIs.
-- Building practical solutions with Laravel and MERN technologies.
-- Exploring Artificial Intelligence and Machine Learning.
-- Understanding software architecture and system design.
-- Creating technology that addresses real-world challenges.
-
-**My philosophy:** Write meaningful code, solve real problems, and never stop learning.
-
----
-
-## ⚡ TECHNOLOGIES & TOOLS
-
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=php,js,python,html,css" alt="Programming languages" />
-</p>
-
-### Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,vite" alt="Frontend technologies" />
-</p>
-
-### Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=laravel,nodejs,express" alt="Backend technologies" />
-</p>
-
-### Databases & Developer Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,vscode,postman" alt="Databases and developer tools" />
-</p>
-
----
-
-## 🚀 FEATURED PROJECTS
+<!-- INTRODUCTION -->
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="35%" align="center" valign="middle">
+  <img src="./assets/sadik-profile.webp" width="230" alt="Sadik Ture portrait"/>
+  <br/><br/>
+  <strong>BUILDING WITH PURPOSE.</strong>
+  <br/>
+  <sub>Engineering the future, one project at a time.</sub>
+</td>
+<td width="65%" valign="middle">
 
-### 🟣 BookEasy ET
+<h2>Hey, I'm Sadik 👋</h2>
 
-An Ethiopian service marketplace connecting customers with local service providers.
+### Software Engineering Student & Developer
 
-**Core areas**
+I'm passionate about transforming ideas into practical digital solutions.
 
-- Service discovery and bookings
-- Beauty and barber services
+I enjoy developing full-stack applications, designing reliable backend systems, and exploring the possibilities of Artificial Intelligence.
+
+- 🎓 Software Engineering — Jimma University
+- 🌍 Jimma, Ethiopia
+- 💻 Full-Stack Web Development
+- 🤖 Artificial Intelligence & Machine Learning
+- 🏗️ Software Architecture & System Design
+- 🚀 Building technology with real-world impact
+
+**My mission:** Create useful technology, solve meaningful problems, and keep growing as an engineer.
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ABOUT -->
+
+<h2 align="center">01 / ABOUT MY ENGINEERING JOURNEY</h2>
+
+<p align="center">
+  I believe great software starts with understanding real problems.
+</p>
+
+<table>
+<tr>
+<td width="33%" align="center">
+  <h3>💡</h3>
+  <strong>PROBLEM SOLVING</strong>
+  <br/>
+  <sub>Turning complex challenges into practical solutions.</sub>
+</td>
+<td width="33%" align="center">
+  <h3>⚙️</h3>
+  <strong>ENGINEERING</strong>
+  <br/>
+  <sub>Building maintainable and scalable applications.</sub>
+</td>
+<td width="33%" align="center">
+  <h3>🧠</h3>
+  <strong>INNOVATION</strong>
+  <br/>
+  <sub>Exploring AI and emerging technologies.</sub>
+</td>
+</tr>
+</table>
+
+---
+
+<!-- TECH STACK -->
+
+<h2 align="center">02 / TECHNOLOGY ECOSYSTEM</h2>
+
+<p align="center">
+  <sub>Tools and technologies I work with and continue to explore.</sub>
+</p>
+
+<h3 align="center">Languages</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,js,python,html,css" alt="Programming languages"/>
+</p>
+
+<h3 align="center">Frontend Engineering</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,tailwind,vite" alt="Frontend stack"/>
+</p>
+
+<h3 align="center">Backend Engineering</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=laravel,nodejs,express" alt="Backend stack"/>
+</p>
+
+<h3 align="center">Databases</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" alt="Database stack"/>
+</p>
+
+<h3 align="center">Developer Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Developer tools"/>
+</p>
+
+---
+
+<!-- PROJECTS -->
+
+<h2 align="center">03 / SELECTED ENGINEERING PROJECTS</h2>
+
+<p align="center">
+  <sub>Ideas transformed into digital solutions.</sub>
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🟣 BookEasy ET</h3>
+
+**Service Marketplace Platform**
+
+A platform designed to connect Ethiopian customers with local service providers.
+
+**Key modules**
+- Service discovery
+- Appointment booking
 - Restaurant ordering
 - Digital payment integration
+- Business management
 
-**Stack:** React, Node.js, Express, MongoDB
+**Technology**
+`React` `Node.js` `Express` `MongoDB`
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### 🔵 Daandii
+<h3>🔵 Daandii</h3>
 
-A web-based indoor campus navigation system designed to help students and visitors navigate university buildings.
+**Indoor Campus Navigation**
 
-**Core areas**
+A smart indoor navigation system designed to help university students and visitors find locations inside campus buildings.
 
+**Key modules**
 - QR-based positioning
 - Interactive indoor maps
-- Route planning
+- Intelligent route planning
 - Augmented reality navigation
+- Accessibility-aware routes
 
-**Stack:** React, Node.js, PostgreSQL, A-Frame
+**Technology**
+`React` `Node.js` `PostgreSQL` `A-Frame`
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 🟢 JU Event Management
+<h3>🟢 JU Event Management</h3>
 
-A university event management platform for organizing events and managing participation.
+**University Event Management System**
 
-**Core areas**
+A platform for managing university events, participants and administrative operations.
 
+**Key modules**
 - Event management
 - Role-based access control
 - User management
+- Registration management
 - Administrative dashboards
 
-**Stack:** Laravel, PHP, MySQL
+**Technology**
+`Laravel` `PHP` `MySQL`
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### 🟡 Gebeya Book
+<h3>🟡 Gebeya Book</h3>
 
-A digital bookkeeping concept designed for Ethiopian small businesses.
+**Digital Bookkeeping Concept**
 
-**Core areas**
+A bookkeeping solution concept designed to help Ethiopian small businesses organize their financial records.
 
+**Key modules**
 - Financial record management
 - Credit tracking
 - Business record organization
 - Intelligent business support
 
-**Focus:** AI-oriented business software
+**Focus**
+`Business Technology` `AI Exploration`
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <p align="center">
   <a href="https://github.com/Sadik-ture?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" />
+    <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/>
   </a>
 </p>
 
 ---
 
-## 📊 GITHUB ANALYTICS
+<!-- ANALYTICS -->
+
+<h2 align="center">04 / GITHUB PERFORMANCE</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sadik-ture&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sadik-ture&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" alt="Most used languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sadik-ture&show_icons=true&hide_border=true&bg_color=0B1020&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB&rank_icon=github" alt="GitHub statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sadik-ture&layout=compact&hide_border=true&bg_color=0B1020&title_color=A78BFA&text_color=E5E7EB" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Sadik-ture&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" alt="GitHub contribution streak" />
-</p>
-
----
-
-## 🐍 CONTRIBUTION ACTIVITY
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Sadik-ture/Sadik-ture/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
+  <img width="75%" src="https://streak-stats.demolab.com?user=Sadik-ture&theme=tokyonight&hide_border=true&background=0B1020&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" alt="GitHub contribution streak"/>
 </p>
 
 ---
 
-## 🎯 CURRENTLY FOCUSED ON
+<!-- CONTRIBUTIONS -->
 
-- Building scalable full-stack applications.
-- Improving software architecture and backend engineering.
-- Developing better REST APIs and database systems.
-- Exploring AI-powered applications.
-- Strengthening problem-solving and software design skills.
-- Contributing to meaningful technology projects.
+<h2 align="center">05 / CONTRIBUTION ACTIVITY</h2>
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/Sadik-ture/Sadik-ture/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation"/>
+</p>
 
 ---
 
-## 🤝 LET'S CONNECT
+<!-- CURRENT FOCUS -->
 
-I'm interested in connecting with developers, exchanging ideas, learning from others, and collaborating on impactful projects.
+<h2 align="center">06 / CURRENTLY EXPLORING</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💻 Full-Stack Engineering
+
+- Scalable web applications
+- Backend architecture
+- RESTful API development
+- Database design
+- Secure authentication systems
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Artificial Intelligence
+
+- Machine Learning fundamentals
+- AI-powered applications
+- Intelligent automation
+- Practical AI integration
+- Data-driven solutions
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- CONNECT -->
+
+<h2 align="center">07 / LET'S BUILD SOMETHING</h2>
+
+<p align="center">
+  I'm always interested in exchanging ideas, learning from other developers, and collaborating on meaningful technology projects.
+</p>
 
 <p align="center">
   <a href="https://github.com/Sadik-ture">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="mailto:sadikture355@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sadik-ture&label=PROFILE%20VIEWS&color=7C3AED&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Sadik-ture&label=PROFILE%20VISITORS&color=7C3AED&style=for-the-badge" alt="Profile visitors"/>
 </p>
 
-<!-- ================ ANIMATED FOOTER ================ -->
+<!-- FOOTER -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:0B1020&height=120&section=footer" alt="Purple animated footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:080B18&height=140&section=footer" alt="Footer"/>
 </p>
 
-<h3 align="center">THINK. BUILD. INNOVATE. REPEAT. 🚀</h3>
+<h2 align="center">THINK. ENGINEER. BUILD. INNOVATE. 🚀</h2>
 
 <p align="center">
-  <i>Building today. Innovating for tomorrow.</i>
+  <i>"Great technology begins with a meaningful idea."</i>
 </p>
