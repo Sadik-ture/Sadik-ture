@@ -1,23 +1,24 @@
-\<!-- ===================== HERO ===================== -->
 
-\<p align="center">
-&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:312E81,100:7C3AED&height=220&section=header&text=SADIK%20TURE&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descAlignY=60&descSize=14](https://capsule-render.vercel.app/api?type=waving\&color=0:0B1020,50:312E81,100:7C3AED\&height=220\&section=header\&text=SADIK%20TURE\&fontSize=55\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST\&descAlignY=60\&descSize=14)" />
-\</p>
+<!-- ================ ANIMATED HEADER ================ -->
 
-\<!-- ===================== TYPING ANIMATION ===================== -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:312E81,100:7C3AED&height=220&section=header&text=SADIK%20TURE&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descAlignY=60&descSize=14" alt="Sadik Ture profile header" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&height=55&lines=Building+Digital+Solutions+with+Code;Full-Stack+Web+Developer;Exploring+Artificial+Intelligence;Turning+Ideas+into+Real+Applications;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=800\&height=55\&lines=Building+Digital+Solutions+with+Code;Full-Stack+Web+Developer;Exploring+Artificial+Intelligence;Turning+Ideas+into+Real+Applications;Always+Learning.+Always+Building)." alt="Animated typing introduction" />
-\</p>
+<!-- ================ TYPING ANIMATION ================ -->
 
-\<!-- ===================== PROFILE INTRO ===================== -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&height=55&lines=Building+Digital+Solutions+with+Code;Full-Stack+Web+Developer;Exploring+Artificial+Intelligence;Turning+Ideas+into+Real+Applications;Always+Learning.+Always+Building." alt="Animated typing introduction" />
+</p>
 
-\<table border="0">
-\<tr>
-\<td width="32%" align="center" valign="middle">
-\<img src="./assets/sadik-profile.webp" width="220" alt="Sadik Ture" />
-\</td>
-\<td width="68%" valign="middle">
+<!-- ================ PROFILE INTRODUCTION ================ -->
+
+<table>
+  <tr>
+    <td width="35%" align="center" valign="middle">
+      <img src="./assets/sadik-profile.webp" width="220" alt="Sadik Ture" />
+    </td>
+    <td width="65%" valign="middle">
 
 # Hello, I'm Sadik 👋
 
@@ -35,21 +36,19 @@ I'm passionate about engineering meaningful digital products, building modern we
 
 🌍 Technology for real-world impact
 
-\</td>
-\</tr>
-\</table>
+    </td>
+  </tr>
+</table>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Sadik-ture](https://github.com/Sadik-ture)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Sadik--ture-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Sadik--ture-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Full--Stack%20%2B%20AI-7C3AED?style=for-the-badge](https://img.shields.io/badge/Focus-Full--Stack%20%2B%20AI-7C3AED?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Location-Ethiopia-312E81?style=for-the-badge](https://img.shields.io/badge/Location-Ethiopia-312E81?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <a href="https://github.com/Sadik-ture">
+    <img src="https://img.shields.io/badge/GitHub-Sadik--ture-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%2B%20AI-7C3AED?style=for-the-badge" alt="Full Stack and AI" />
+  <img src="https://img.shields.io/badge/Location-Ethiopia-312E81?style=for-the-badge" alt="Ethiopia" />
+</p>
 
 ---
-
-\<!-- ===================== ABOUT ===================== -->
 
 ## 👨‍💻 ABOUT ME
 
@@ -68,43 +67,39 @@ My interests include:
 
 ---
 
-\<!-- ===================== TECH STACK ===================== -->
-
 ## ⚡ TECHNOLOGIES & TOOLS
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,js,python,html,css](https://skillicons.dev/icons?i=php,js,python,html,css)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=php,js,python,html,css" alt="Programming languages" />
+</p>
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,tailwind,vite](https://skillicons.dev/icons?i=react,tailwind,vite)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,tailwind,vite" alt="Frontend technologies" />
+</p>
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=laravel,nodejs,express](https://skillicons.dev/icons?i=laravel,nodejs,express)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,nodejs,express" alt="Backend technologies" />
+</p>
 
 ### Databases & Developer Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,vscode,postman](https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,vscode,postman)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,vscode,postman" alt="Databases and developer tools" />
+</p>
 
 ---
 
-\<!-- ===================== PROJECTS ===================== -->
-
 ## 🚀 FEATURED PROJECTS
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
 ### 🟣 BookEasy ET
 
@@ -119,8 +114,8 @@ An Ethiopian service marketplace connecting customers with local service provide
 
 **Stack:** React, Node.js, Express, MongoDB
 
-\</td>
-\<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
 ### 🔵 Daandii
 
@@ -135,10 +130,10 @@ A web-based indoor campus navigation system designed to help students and visito
 
 **Stack:** React, Node.js, PostgreSQL, A-Frame
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
 ### 🟢 JU Event Management
 
@@ -153,8 +148,8 @@ A university event management platform for organizing events and managing partic
 
 **Stack:** Laravel, PHP, MySQL
 
-\</td>
-\<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
 ### 🟡 Gebeya Book
 
@@ -169,44 +164,38 @@ A digital bookkeeping concept designed for Ethiopian small businesses.
 
 **Focus:** AI-oriented business software
 
-\</td>
-\</tr>
-\</table>
+    </td>
+  </tr>
+</table>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Sadik-ture?tab=repositories](https://github.com/Sadik-ture?tab=repositories)">
-&#x20;   \<img src="[https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/Sadik-ture?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" />
+  </a>
+</p>
 
 ---
-
-\<!-- ===================== GITHUB ANALYTICS ===================== -->
 
 ## 📊 GITHUB ANALYTICS
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Sadik-ture&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB](https://github-readme-stats.vercel.app/api?username=Sadik-ture\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=8B5CF6\&text_color=E5E7EB)" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sadik-ture&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB](https://github-readme-stats.vercel.app/api/top-langs/?username=Sadik-ture\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&text_color=E5E7EB)" />
-\</p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sadik-ture&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB" alt="GitHub statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sadik-ture&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" alt="Most used languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=Sadik-ture&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA](https://streak-stats.demolab.com?user=Sadik-ture\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=A78BFA\&fire=8B5CF6\&currStreakLabel=A78BFA)" />
-\</p>
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Sadik-ture&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" alt="GitHub contribution streak" />
+</p>
 
 ---
-
-\<!-- ===================== CONTRIBUTION SNAKE ===================== -->
 
 ## 🐍 CONTRIBUTION ACTIVITY
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/Sadik-ture/Sadik-ture/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Sadik-ture/Sadik-ture/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated GitHub contribution snake" />
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Sadik-ture/Sadik-ture/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
+</p>
 
 ---
-
-\<!-- ===================== CURRENT FOCUS ===================== -->
 
 ## 🎯 CURRENTLY FOCUSED ON
 
@@ -219,24 +208,31 @@ A digital bookkeeping concept designed for Ethiopian small businesses.
 
 ---
 
-\<!-- ===================== CONNECT ===================== -->
-
 ## 🤝 LET'S CONNECT
 
 I'm interested in connecting with developers, exchanging ideas, learning from others, and collaborating on impactful projects.
 
-\<p align="center">   \<a href="[https://github.com/Sadik-ture](https://github.com/Sadik-ture)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="mailto\:sadikture355\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/Sadik-ture">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+  </a>
+  <a href="mailto:sadikture355@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Sadik-ture&label=PROFILE%20VIEWS&color=7C3AED&style=flat-square](https://komarev.com/ghpvc/?username=Sadik-ture\&label=PROFILE%20VIEWS\&color=7C3AED\&style=flat-square)" /> \</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Sadik-ture&label=PROFILE%20VIEWS&color=7C3AED&style=flat-square" alt="Profile views" />
+</p>
 
-\<!-- ===================== FOOTER ===================== -->
+<!-- ================ ANIMATED FOOTER ================ -->
 
-\<p align="center">
-&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:0B1020&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7C3AED,50:312E81,100:0B1020\&height=120\&section=footer)" />
-\</p>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:0B1020&height=120&section=footer" alt="Purple animated footer" />
+</p>
 
-\<h3 align="center">THINK. BUILD. INNOVATE. REPEAT. 🚀\</h3>
+<h3 align="center">THINK. BUILD. INNOVATE. REPEAT. 🚀</h3>
 
-\<p align="center">
-&#x20; \<i>Building today. Innovating for tomorrow.\</i>
-\</p>
+<p align="center">
+  <i>Building today. Innovating for tomorrow.</i>
+</p>
